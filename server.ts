@@ -1562,6 +1562,7 @@ async function startServer() {
       createViteServer({
         server: {
           middlewareMode: true,
+          allowedHosts: true,
           hmr: disableHmr ? false : { server: httpServer },
           ws: disableHmr ? false : undefined,
         },
